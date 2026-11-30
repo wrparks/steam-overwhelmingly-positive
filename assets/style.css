@@ -48,3 +48,16 @@ nav a:hover,nav a:focus{color:#fff;background:#276b91}
 #games-table tbody tr[hidden] {
   display: none !important;
 }
+
+/* SEO update: linked masthead, linked tags, facts table, ranked lists, tag index. */
+.site-header a.site-title,.site-header a.site-title:visited,.site-header a.site-title:hover{color:#fff;text-decoration:none}
+a.tag,a.tag:visited{color:#254b60;text-decoration:none}
+a.tag:hover{background:#d3e6f0;color:#b04422}
+.facts{width:auto;margin:10px 0;font-size:14px}
+.facts th{width:130px}
+.ranked{columns:2 340px;column-gap:28px;padding-left:28px}
+.ranked li{margin:0 0 5px;break-inside:avoid}
+.tag-index{columns:4 190px;column-gap:20px;list-style:none;padding:0}
+.tag-index li{margin:0 0 5px;break-inside:avoid}
+.pager{margin-top:22px;font-weight:bold}
+.breadcrumb span{color:#17232b}
