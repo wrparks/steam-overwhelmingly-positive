@@ -61,3 +61,5 @@ a.tag:hover{background:#d3e6f0;color:#b04422}
 .tag-index li{margin:0 0 5px;break-inside:avoid}
 .pager{margin-top:22px;font-weight:bold}
 .breadcrumb span{color:#17232b}
+.faq h3{font-size:17px;margin:18px 0 4px}
+.faq p{margin:0 0 8px;max-width:820px}
